@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Deep Work">
-  <rect width="64" height="64" rx="14" fill="#1f3a34"/>
-  <path d="M18 17h15.5c8.3 0 13.5 5.5 13.5 15s-5.2 15-13.5 15H18V17Z" fill="none" stroke="#d9f0e5" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M18 32h13" stroke="#d9f0e5" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="47" cy="46" r="8" fill="#e5b567"/>
-  <path d="M44 46h6M47 43v6" stroke="#1f3a34" stroke-width="2.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7aa7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 3h8l4 4v13a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 20V4.5A1.5 1.5 0 0 1 7.5 3H6z" />
+  <path d="M14 3v4h4" />
+  <path d="M9 14.5l2 2 3.5-4" stroke="#e5b567" />
 </svg>
